@@ -1,8 +1,8 @@
 ### 👋 Hello, I am Aastha Oza!
 
-🎓 University of Houston - Cullen College of Engineering
-💻 Junior majoring in Computer Engineering and Analytics
-🌱 Experienced in data analysis and virtual reality applications
+🎓 University of Houston - Cullen College of Engineering  
+💻 Junior majoring in Computer Engineering and Analytics  
+🌱 Experienced in data analysis and virtual reality applications  
 💡 Passionate about solving complex problems through technology 
 
 ---
