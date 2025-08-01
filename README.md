@@ -9,8 +9,8 @@
 
 ## Technical Skills
 
-**Languages:** Python, C++
-**Tools:** Pandas, NumPy, scikit-learn, Unity, MATLAB, Simulink  
+**Languages:** Python, C++  
+**Tools:** Pandas, NumPy, scikit-learn, Unity, MATLAB, Simulink    
 **Other Skills:** Excel, Git, Arduino  
 
 ---
@@ -40,7 +40,7 @@ Representing UH Engineering through:
 
 Always open to new ideas, collaborations, and learning opportunities!
 
-📫 **Email:** adoza@cougarnet.uh.edu 
+📫 **Email:** adoza@cougarnet.uh.edu   
 🔗 **LinkedIn:** www.linkedin.com/in/aastha-oza1
 <!--
 **AasthaOza21/AasthaOza21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
